@@ -2,7 +2,7 @@
 %global toolchain clang
 
 Name:           redumper
-Version:        b781
+Version:        b782
 Release:        %autorelease
 Summary:        Low level CD dumper utility
 
